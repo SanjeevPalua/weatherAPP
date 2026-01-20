@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+nav{
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#colorChange{
+    background-color: #555;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#weatherApp {
+    margin: 20px;
+    text-align: center;
+}
+#cityInput {
+    padding: 10px;
+    font-size: 16px;
+    width: 200px;
+    border-radius: 5px;
+}
+#getWeatherBtn {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 7px;
+    margin-left: 10px;
+}
+
+#weatherResult {
+    margin-top: 20px;
+    font-size: 18px;
+    color: rgb(33, 33, 72);
+    background-color: bisque;
+
+}
+
+#main{
+    min-height: 100vh;
+    transition: background-color 0.5s ease;
+    display: flex ;
+    flex-direction: column;
+    gap: 15px;
+}
